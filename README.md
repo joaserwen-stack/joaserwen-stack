@@ -2,7 +2,7 @@
 
 **Étudiant Ingénieur IT à l'ISEN Ouest | Cybersécurité, Data & Systèmes Embarqués**
 
-Actuellement à la recherche d'un **stage technique de M1 (4 à 6 mois dès Mai 2027)**, avec l'objectif de poursuivre sur un **contrat de professionnalisation** pour ma dernière année d'ingénieur (rythme : 6 mois école / 6 mois entreprise). Mon profil hybride me permet d'intervenir sur l'ensemble de la chaîne de valeur IT, de l'infrastructure matérielle (embarqué/FPGA) à l'analyse algorithmique des données et la sécurité réseau.
+Actuellement à la recherche d'un **stage technique de M1 (3 à 5 mois de Mai 2027 à Septembre)**, avec l'objectif de poursuivre sur un **contrat de professionnalisation** pour ma dernière année d'ingénieur (rythme : 6 mois école / 6 mois entreprise). Mon profil hybride me permet d'intervenir sur l'ensemble de la chaîne de valeur IT, de l'infrastructure matérielle (embarqué/FPGA) à l'analyse algorithmique des données et la sécurité réseau.
 
 ### Stack Technique & Compétences
 
